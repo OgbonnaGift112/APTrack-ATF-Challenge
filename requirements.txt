@@ -1,0 +1,6 @@
+groq
+sentence-transformers
+pydantic
+scikit-learn
+numpy
+pypdf
