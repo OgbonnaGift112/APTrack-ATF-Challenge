@@ -1,0 +1,15 @@
+# Secret API keys and environment files
+.env
+.streamlit/secrets.toml
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+atf_env/
+venv/
+.venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
