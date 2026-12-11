@@ -4,9 +4,9 @@ from ui.views import render_applicant_view, render_audit_log_view, render_review
 
 load_dotenv()
 
-st.set_page_config(page_title="APTrack | Academic Appointment & Promotion Tracker", layout="wide")
+st.set_page_config(page_title="AscendAI | Academic Appointment & Promotion Tracker", layout="wide")
 
-st.title("🎓 APTrack — AI-Enabled Appointment & Promotion Tracking System")
+st.title("🎓 AscendAI — AI-Enabled Appointment & Promotion Tracking System")
 st.caption("Nigerian University of Technology and Management (NUTM) | Team Amazing Grace — ATF AI Challenge")
 
 role = st.sidebar.radio(
@@ -22,7 +22,7 @@ role = st.sidebar.radio(
 
 st.sidebar.markdown("---")
 st.sidebar.info(
-    "**Governance Guardrail:** APTrack provides policy-grounded advisory screening only. "
+    "**Governance Guardrail:** AscendAI provides policy-grounded advisory screening only. "
     "Final decisions belong exclusively to authorized university committees."
 )
 

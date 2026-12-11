@@ -160,7 +160,7 @@ def evaluate_candidate_with_rag(
         }
 
     system_prompt = (
-        "You are APTrack's Academic Appointment & Promotion Policy Assistant. "
+        "You are AscendAI's Academic Appointment & Promotion Policy Assistant. "
         "Evaluate the candidate ONLY against the retrieved policy records provided. "
         "CRITICAL RULES:\n"
         "1. NEVER issue an 'Approved' or 'Rejected' verdict. Output preliminary readiness only.\n"
